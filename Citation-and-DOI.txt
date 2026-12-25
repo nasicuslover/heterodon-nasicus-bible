@@ -1,0 +1,8 @@
+RECOMMENDED CITATION
+
+Nasicus Lover. (2026). The Heterodon nasicus Bible: An interdisciplinary scientific monograph (December 2026 edition) [Book]. Zenodo. https://doi.org/[INSERT RESERVED DOI]
+
+DOI: [INSERT RESERVED DOI]
+Zenodo record: [INSERT PUBLIC ZENODO RECORD URL AFTER PUBLICATION]
+
+Before publication, retain the placeholders. After Zenodo reserves the DOI, replace the DOI placeholder in this file and in the redistribution package. The DOI becomes registered and publicly resolvable when the Zenodo record is published.

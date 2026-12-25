@@ -1,0 +1,11 @@
+PUBLIC REDISTRIBUTION PACK — PRE-LAUNCH VERSION
+
+This folder contains only public-facing distribution files. The DOI and Zenodo record URL are placeholders until the Zenodo draft is created and its DOI is reserved.
+
+The_Heterodon_nasicus_Bible.pdf
+Cover.jpg
+About-the-book.txt
+Citation-and-DOI.txt
+Rights-and-licensing.txt
+SHA256.txt
+README.md
