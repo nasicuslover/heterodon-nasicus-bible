@@ -5,4 +5,4 @@ Nasicus Lover. (2026). The Heterodon nasicus Bible: An interdisciplinary scienti
 DOI: https://doi.org/10.5281/zenodo.25618972
 Zenodo record: [INSERT PUBLIC ZENODO RECORD URL AFTER PUBLICATION]
 
-Before publication, retain the placeholders. After Zenodo reserves the DOI, replace the DOI placeholder in this file and in the redistribution package. The DOI becomes registered and publicly resolvable when the Zenodo record is published.
+The version DOI has been reserved and is included above. It becomes registered and publicly resolvable when the Zenodo record is published. Add the public Zenodo record URL after publication. Before making the redistribution package public, ensure its citation and DOI information match this file.
