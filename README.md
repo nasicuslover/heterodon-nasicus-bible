@@ -24,4 +24,4 @@ Redistribution is encouraged. Please preserve the attribution and license inform
 
 ## Contact
 
-Project email: nasicus.lover@protonmail.com
+Project email: nasicus.lover@proton.me
