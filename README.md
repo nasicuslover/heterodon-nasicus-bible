@@ -8,7 +8,7 @@ The Heterodon nasicus Bible is a 236-page illustrated reference monograph on the
 - **Edition:** December 2026
 - **Access:** Free of charge
 - **License:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), subject to separately credited or excluded third-party material
-- **Canonical version DOI: 10.5281/zenodo.25618972 (registered and publicly resolvable).
+- **Canonical version DOI:** 10.5281/zenodo.25618972 (registered and publicly resolvable).
 - **Zenodo record:** https://zenodo.org/records/25618972
 
 ## Download
