@@ -2,8 +2,7 @@ PUBLIC REDISTRIBUTION PACKAGE — VERSION 1
 
 This archive contains the approved final PDF and its public-facing distribution materials. It contains no private contact directory, internal correspondence, website files, or landing-page assets.
 
-The version DOI has been reserved: 10.5281/zenodo.25618972. It becomes registered and publicly resolvable when the Zenodo record is published.
-Zenodo record address: https://zenodo.org/records/25618972
+The version DOI 10.5281/zenodo.25618972 is registered and publicly resolvable. Zenodo record: https://zenodo.org/records/25618972
 
 Files:
 The_Heterodon_nasicus_Bible.pdf
